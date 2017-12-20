@@ -1,13 +1,13 @@
 # Roadmap
-- [ ] CLI module
-- [ ] Command
-    - [ ] Aliases
-- [ ] Parameter 
+- [X] CLI module
+- [X] Command
+    - [X] Aliases
+- [X] Parameter 
    - [ ] Casting
    - [ ] Variadic
    - [ ] Subcommands
-- [ ] Option
-    - [ ] Aliases
+- [X] Option
+    - [X] Aliases
     - [ ] Default value
 - [ ] Validation 
     - [ ] Runtime custom parsing like Clime
