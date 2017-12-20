@@ -1,0 +1,21 @@
+# Roadmap
+- [ ] CLI module
+- [ ] Command
+    - [ ] Aliases
+- [ ] Parameter 
+   - [ ] Casting
+   - [ ] Variadic
+   - [ ] Subcommands
+- [ ] Option
+    - [ ] Aliases
+    - [ ] Default value
+- [ ] Validation 
+    - [ ] Runtime custom parsing like Clime
+- [ ] Help generation
+   - [ ] Versioning
+   - [ ] Global 
+   - [ ] Command
+   - [ ] Overridable
+- [ ] Autocomplete
+- [ ] Typo suggestion
+- [ ] i18n generation
