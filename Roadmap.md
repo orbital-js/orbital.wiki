@@ -11,6 +11,11 @@
     - [ ] Default value 
 - [ ] Validation 
     - [ ] Runtime custom parsing like Clime
+- [ ] Dependency Injection 
+    - [ ] Create Injectable providers
+    - [ ] Modules
+    - [ ] Subcommands
+    - [ ] First-party packages
 - [ ] Help generation
    - [ ] Versioning
    - [X] Global 
