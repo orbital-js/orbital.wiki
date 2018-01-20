@@ -8,12 +8,12 @@
    - [ ] Subcommands
 - [X] Option
     - [X] Aliases
-    - [ ] Default value
+    - [ ] Default value 
 - [ ] Validation 
     - [ ] Runtime custom parsing like Clime
 - [ ] Help generation
    - [ ] Versioning
-   - [ ] Global 
+   - [X] Global 
    - [ ] Command
    - [ ] Overridable
 - [ ] Autocomplete
