@@ -8,7 +8,7 @@
    - [ ] Subcommands
 - [X] Option
     - [X] Aliases
-    - [ ] Default value 
+    - [X] Default value 
 - [ ] Validation 
     - [ ] Runtime custom parsing like Clime
 - [ ] Dependency Injection 
