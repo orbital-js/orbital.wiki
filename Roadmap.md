@@ -15,7 +15,6 @@
    - [ ] Versioning
    - [X] Global 
    - [ ] Command
-   - [ ] Overridable
 
 Post-v1.0
 - [ ] Dependency Injection 
@@ -23,3 +22,7 @@ Post-v1.0
     - [ ] Modules
     - [ ] Subcommands
     - [ ] First-party packages
+- [ ] Help overrides
+- [ ] Autocomplete
+- [ ] Typo suggestion
+- [ ] i18n generation
