@@ -11,16 +11,15 @@
     - [X] Default value 
 - [ ] Validation 
     - [ ] Runtime custom parsing like Clime
-- [ ] Dependency Injection 
-    - [ ] Create Injectable providers
-    - [ ] Modules
-    - [ ] Subcommands
-    - [ ] First-party packages
 - [ ] Help generation
    - [ ] Versioning
    - [X] Global 
    - [ ] Command
    - [ ] Overridable
-- [ ] Autocomplete
-- [ ] Typo suggestion
-- [ ] i18n generation
+
+Post-v1.0
+- [ ] Dependency Injection 
+    - [ ] Create Injectable providers
+    - [ ] Modules
+    - [ ] Subcommands
+    - [ ] First-party packages
