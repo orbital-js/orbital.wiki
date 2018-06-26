@@ -5,7 +5,7 @@
 - [X] Parameter 
    - [ ] Casting
    - [ ] Variadic
-   - [ ] Subcommands
+- [X] Subcommands
 - [X] Option
     - [X] Aliases
     - [X] Default value 
