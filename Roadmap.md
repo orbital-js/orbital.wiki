@@ -20,7 +20,7 @@ Post-v1.0
 - [ ] Dependency Injection 
     - [ ] Create Injectable providers
     - [ ] Modules
-    - [ ] Subcommands
+    - [X] Subcommands
     - [ ] First-party packages
 - [ ] Help overrides
 - [ ] Autocomplete
